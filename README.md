@@ -10,6 +10,7 @@ Mechanical engineering student at the University of South Florida, Judy Genshaft
 | --- | --- | --- |
 | [Lower-limb exoskeleton](https://williamheck26-png.github.io/exoskeleton.html) | Mechanical integration, actuator packaging, adjustable rails | CAD development |
 | [Bionic arm & articulated hand](https://williamheck26-png.github.io/bionic-arm.html) | ABENICS-based shoulder, joint layout, passive hand | Movable CAD concept |
+| [Minecraft sheep robot](https://williamheck26-png.github.io/minecart-sheep.html) | Testing Lead, prototype troubleshooting, technical documentation, student outreach | Prototype presented · Fall 2026 |
 | [Automotive restoration](https://williamheck26-png.github.io/automotive-restoration.html) | Subaru BRZ and Dodge Dart: repair, diagnosis, parts sourcing, and reassembly | Hands-on team projects |
 | [SoutheastCon robotics](https://williamheck26-png.github.io/southeastcon.html) | Motor research, drivetrain and mechanism concepts | Team development |
 
