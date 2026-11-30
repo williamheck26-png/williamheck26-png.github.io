@@ -1,0 +1,7 @@
+.project-visual.minecart-sheep{background:#edf2f5}
+.project-visual.minecart-sheep img{object-fit:contain;object-position:center}
+.case-cover.minecart-sheep{background:#edf2f5;overflow:hidden}
+.case-cover.minecart-sheep img{width:100%;height:auto;max-height:none;object-fit:contain;object-position:center}
+.case-cover.minecart-sheep~.case-gallery{display:block;max-width:1000px;margin-inline:auto}
+.case-cover.minecart-sheep~.case-gallery img{width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:600px){.case-cover.minecart-sheep~.case-gallery{padding-inline:20px}}
